@@ -1,0 +1,18 @@
+{
+  "experiment": "D10_quick",
+  "source": "HuGaDB",
+  "target": "LTMM",
+  "zero_shot": {
+    "acc": 0.8185,
+    "f1": 0.0
+  },
+  "coral": {
+    "acc": 0.8731,
+    "f1": 0.7295
+  },
+  "supervised_loo": {
+    "acc": 0.993,
+    "f1": 0.9808
+  },
+  "delta_f1_coral": 0.7295
+}
